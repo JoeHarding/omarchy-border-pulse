@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "jwh.border-pulse",
+  "name": "Active Border",
+  "version": "1.0.0",
+  "author": "jwh",
+  "description": "Toggle and style the animated active window border",
+  "kinds": ["bar-widget"],
+  "entryPoints": {
+    "barWidget": "BarWidget.qml"
+  },
+  "barWidget": {
+    "displayName": "Active Border",
+    "description": "Toggle and style the animated active window border",
+    "category": "Appearance",
+    "allowMultiple": false,
+    "defaultSection": "right"
+  }
+}

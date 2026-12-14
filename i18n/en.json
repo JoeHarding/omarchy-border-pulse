@@ -1,0 +1,22 @@
+{
+  "title": "Active Border",
+  "tooltip.off": "Active border: Off\nLeft-click: Enable · Right-click: Styles",
+  "tooltip.on": "Active border: %1\nLeft-click: Turn off · Right-click: Styles",
+  "style.off": "Off (Theme default)",
+  "style.pulse": "Neon Pulse",
+  "style.halo": "Neon Halo",
+  "style.orbit": "Dual Orbit",
+  "style.neon-orbit": "Neon Dual Orbit",
+  "style.drift": "Theme Drift",
+  "style.neon-drift": "Neon Theme Drift",
+  "style.rainbow": "Rainbow Glow",
+  "style.solid": "Static 3px",
+  "desc.pulse": "Slow circling neon comet",
+  "desc.halo": "Circling pulse + soft glow",
+  "desc.orbit": "Twin opposite highlights",
+  "desc.neon-orbit": "Twin highlights + orbiting glow",
+  "desc.drift": "Slow two-tone theme blend",
+  "desc.neon-drift": "Two-tone blend + orbiting glow",
+  "desc.rainbow": "Slow orbiting RGB neon glow",
+  "desc.solid": "Bold 3px accent, no motion"
+}
